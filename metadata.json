@@ -1,0 +1,6 @@
+{
+  "name": "SMK Prima Unggul CBT",
+  "description": "Aplikasi ujian online (Computer Based Test) untuk SMK Prima Unggul dengan role Admin, Guru, dan Siswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
